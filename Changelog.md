@@ -1,1 +1,25 @@
-asdf
+_Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
+
+# 0.10.2
+* **Added**
+  * Config option to make DP better suited for people who are colorblind
+  * Config options to tweak the pocket rendering for lower spec computers
+  * Command to temporarily try the new config options:
+    * `/dimptweak <colorblindMode|particlePlanes|fancyRendering> [value]`
+    * When used alone, the command returns the current value for each option
+    * Valid values for each sub command:
+      * colorblindMode = `true` or `false`
+      * particlePlanes _(number of rendered particle planes)_ = `1 - 50`
+      * fancyRendering = `true` or `false` _(if false, the walls of a DP will be rendered as a static texture)_
+* **Changed**
+  * When dropped as an item a DP just uses a static texture instead of the complex particle field
+* **Fixed**
+  * Books no longer stackable
+  * Pocket no longer renders way darker than it should
+  * Walls can no longer be picked up via middle click, cannot be placed at all, and are not breakable even in creative mode. (If you really want to do that anyway, there is a config option now that reenables that stuff)
+
+# 0.10.0
+* **Added**
+  * _RF Support:_ You can now transfer RF into and out of Dimensional Pockets!
+* **Changed**
+  * FANCY NEW LOOK :D
