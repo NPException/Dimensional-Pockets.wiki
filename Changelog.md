@@ -1,5 +1,12 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
+# 0.10.3
+* **Changed**
+  * Pocket room generation. No more "noisy neighbours". Pockets are now spaced 20 chunks apart, so you neither have to render stuff from other pockets, nor here noises from them or even have them loaded. That's just the case for newly generated pockets though.
+  * Buffed up the update check a bit
+* **Fixed**
+  * Horrible, horrible bug which was fortunately not noticeable in earlier versions
+
 # 0.10.2
 * **Added**
   * Config option to make DP better suited for people who are colorblind
