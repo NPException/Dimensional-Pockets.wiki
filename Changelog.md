@@ -1,6 +1,6 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# 0.10.3 - _not yet released_
+# 0.10.3 - current release
 * **Added**
   * Config option to disable/enable chunk loading of pocket rooms
 * **Changed**
@@ -9,7 +9,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 * **Fixed**
   * Horrible, horrible bug which was fortunately not noticeable in earlier versions
 
-# 0.10.2 - current release
+# 0.10.2
 * **Added**
   * Config option to make DP better suited for people who are colorblind
   * Config options to tweak the pocket rendering for lower spec computers
