@@ -2,7 +2,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 
 # 0.10.3 - _not yet released_
 * **Changed**
-  * Pocket room generation. No more "noisy neighbours". Pockets are now spaced 20 chunks apart, so you neither have to render stuff from other pockets, nor here noises from them or even have them loaded. That's just the case for newly generated pockets though.
+  * Pocket room generation. No more "noisy neighbours". Pockets are now spaced 20 chunks apart, so you neither have to render stuff from other pockets, nor hear noises from them or even have them loaded. That's just the case for newly generated pockets though.
   * Buffed up the update check a bit
 * **Fixed**
   * Horrible, horrible bug which was fortunately not noticeable in earlier versions
