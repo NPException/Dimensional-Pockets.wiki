@@ -1,6 +1,8 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
 # 0.10.3 - _not yet released_
+* **Added**
+  * Config option to disable/enable chunk loading of pocket rooms
 * **Changed**
   * Pocket room generation. No more "noisy neighbours". Pockets are now spaced 20 chunks apart, so you neither have to render stuff from other pockets, nor hear noises from them or even have them loaded. That's just the case for newly generated pockets though.
   * Buffed up the update check a bit
