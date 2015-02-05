@@ -1,0 +1,1 @@
+[![Stop Mod Reposts](http://i.imgur.com/7Dk43Wl.png)](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mods-discussion/2314237-list-of-sites-stealing-minecraft-content-updated)
