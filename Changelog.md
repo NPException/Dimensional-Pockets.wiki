@@ -1,6 +1,14 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# 0.10.3 - current release
+# 0.10.4 - current release
+* **Added**
+  * Ability to transfer items into and out of the Dimensional Pocket. The DP forwards all items to inventories that are adjacent to it or it's inner Connectors. (Given that the mode of the side in question is set to "Transfer")
+* **Changed**
+  * Changed "RF-Transfer" mode to "Transfer". There is no need for two different modes. (At least not yet)
+* **Fixed**
+  * Disabled teleport ability of EnderIO Traveler Staff and Ender Pearls inside of Dimensional Pockets
+
+# 0.10.3
 * **Added**
   * Config option to disable/enable chunk loading of pocket rooms
 * **Changed**
