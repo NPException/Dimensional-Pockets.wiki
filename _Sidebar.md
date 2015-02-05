@@ -1,1 +1,3 @@
-[Changelog|Changelog]
+[[Home]]
+
+[[Changelog]]
