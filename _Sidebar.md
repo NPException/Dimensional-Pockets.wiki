@@ -1,8 +1,8 @@
-[[Home]] - [[Changelog]]
+[[Home]]
 
 -----
 
-**Content**
+**Mod Content**
 * [[Dimensional Pocket]]
 * Items
   * [[Guide To Dimensional Pockets]]
@@ -12,3 +12,5 @@
 -----
 
 [[Config File]]
+
+[[Changelog]]
