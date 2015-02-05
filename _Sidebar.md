@@ -1,3 +1,14 @@
-[[Home]]
+[[Home]] - [[Changelog]]
 
-[[Changelog]]
+-----
+
+**Content**
+* [[Dimensional Pocket]]
+* Items
+  * [[Guide To Dimensional Pockets]]
+  * [[End Crystal]]
+  * [[Nether Crystal]]
+
+-----
+
+[[Config File]]
