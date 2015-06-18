@@ -7,6 +7,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Clientside Inventory calls crashing server
   * Unjustified warning on server startup if chunkloading of pockets is deactivated in config
   * Bonmealing grass in the pocket crashes the client
+  * (hopefully... otherwise with next OC release...) Crash when opening guide book
 * **Workarounds to problems (for now)**
   * DP prevents server startup if a pocket block was placed in a dynamically loaded dimension (f.e. a MystCraft or Galacticraft world)
 
