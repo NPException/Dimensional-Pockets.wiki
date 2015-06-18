@@ -1,6 +1,16 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# 0.10.4 - current release
+# 0.10.5 - current release
+* **Added**
+  * Particle field rendering now requires MC fancy graphics to be enabled
+* **Fixed**
+  * Clientside Inventory calls crashing server
+  * Unjustified warning on server startup if chunkloading of pockets is deactivated in config
+  * Bonmealing grass in the pocket crashes the client
+* **Workarounds to problems (for now)**
+  * DP prevents server startup if a pocket block was placed in a dynamically loaded dimension (f.e. a MystCraft or Galacticraft world)
+
+# 0.10.4
 * **Added**
   * Ability to transfer items into and out of the Dimensional Pocket. The DP forwards all items to inventories that are adjacent to it or it's inner Connectors. (Given that the mode of the side in question is set to "Transfer")
 * **Changed**
