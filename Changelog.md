@@ -3,7 +3,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 # 0.10.6 - current release
 * **Changed**
   * DP now requires [OmnisCore 0.0.6](https://github.com/Jezza/OmnisCore/wiki/Downloads) --- *[(Direct Download)](http://bit.ly/1CbDSId)*
-  * Pocket rooms will now be chunkloaded whether their DP block is placed or not
+  * Pocket rooms will now be chunkloaded no matter if their DP block is placed or not
 
 # 0.10.5
 * **Added**
