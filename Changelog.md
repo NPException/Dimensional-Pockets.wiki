@@ -1,6 +1,11 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# 0.10.5 - current release
+# 0.10.6 - current release
+* **Changed**
+  * DP now requires [OmnisCore 0.0.6](https://github.com/Jezza/OmnisCore/wiki/Downloads) --- *[(Direct Download)](http://bit.ly/1CbDSId)*
+  * Pocket rooms will now be chunkloaded whether their DP block is placed or not
+
+# 0.10.5
 * **Added**
   * Particle field rendering now requires MC fancy graphics to be enabled
 * **Fixed**
