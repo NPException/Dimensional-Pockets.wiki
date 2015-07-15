@@ -7,6 +7,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * New alternative particle field rendering using a shader (must be activated in config. can also be set temporarily by using the `/dimptweak` command)
 * **Changed**
   * Changed `B:use_fancy_rendering` to `I:force_fancy_rendering` in config. Particle field fancyness can thereby be forced independent of Minecraft's graphics settings.
+  * Made resistance of DP configurable
 * **Fixed**
   * Screen going blank when EnderIO configuration GUI was opened with an adjacent DP
 
