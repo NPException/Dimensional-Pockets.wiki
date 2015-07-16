@@ -1,6 +1,7 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# *Next version `(0.10.7)`* 
+# *Next version*
+`(0.10.7)`
 * **Added**
   * OpenComputers support
   * Anonymous usage statistics (only if snooper is activated. *If it is possible with the analytics service I have yet to choose, I'll provide a public links to all statistics and the data that will be collected.*)
