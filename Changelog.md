@@ -10,6 +10,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Made resistance of DP configurable
 * **Fixed**
   * Screen going blank when EnderIO configuration GUI was opened with an adjacent DP
+  * Dimensional Pocket did not drop propper item if broken by a BC quarry
 
 # 0.10.6 - *current release*
 * **Changed**
