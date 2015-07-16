@@ -12,7 +12,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Screen going blank when EnderIO configuration GUI was opened with an adjacent DP
   * Dimensional Pocket did not drop propper item if broken by a BC quarry
 
-# 0.10.6 - *current release*
+# Current release - 0.10.6
 * **Changed**
   * DP now requires [OmnisCore 0.0.6](https://github.com/Jezza/OmnisCore/wiki/Downloads) --- *[(Direct Download)](http://bit.ly/1CbDSId)*
   * Pocket rooms will now be chunkloaded no matter if their DP block is placed or not
