@@ -5,7 +5,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 * **Added**
   * Fluid transfer support (finally :D)
   * OpenComputers support
-  * Anonymous usage statistics (only if snooper is activated. *If it is possible with the analytics service I have yet to choose, I'll provide a public links to all statistics and the data that will be collected.*)
+  * Anonymous usage statistics (only if snooper is activated. *If it is possible with the analytics service I have yet to choose, I'll provide a public link to all statistics and the data that will be collected.*)
   * New alternative particle field rendering using a shader (must be activated in config. can also be set temporarily by using the `/dimptweak` command)
 * **Changed**
   * Changed `B:use_fancy_rendering` to `I:force_fancy_rendering` in config. Particle field fancyness can thereby be forced independent of Minecraft's graphics settings.
