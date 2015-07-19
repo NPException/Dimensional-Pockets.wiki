@@ -1,11 +1,13 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# *Next version*
-`(0.11.0)`
+# Current release - 0.11.0
 * **Added**
   * Fluid transfer support (finally :D)
   * OpenComputers support
-  * Anonymous usage statistics (only if snooper is activated. *If it is possible with the analytics service I have yet to choose, I'll provide a public link to all statistics and the data that will be collected.*)
+  * Anonymous usage statistics (only if snooper is activated. Can be deactivated in config.) Data collected include mainly:
+    * Number of Pockets crafted/placed/broken
+    * Amount of RF/Fluids transfered
+    * Language, OS, and Java version of users
   * New alternative particle field rendering using a shader (must be activated in config. can also be set temporarily by using the `/dimptweak` command)
 * **Changed**
   * Changed `B:use_fancy_rendering` to `I:force_fancy_rendering` in config. Particle field fancyness can thereby be forced independent of Minecraft's graphics settings.
@@ -14,7 +16,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Screen going blank when EnderIO configuration GUI was opened with an adjacent DP
   * Dimensional Pocket did not drop propper item if broken by a BC quarry
 
-# Current release - 0.10.6
+# 0.10.6
 * **Changed**
   * DP now requires [OmnisCore 0.0.6](https://github.com/Jezza/OmnisCore/wiki/Downloads) --- *[(Direct Download)](http://bit.ly/1CbDSId)*
   * Pocket rooms will now be chunkloaded no matter if their DP block is placed or not
