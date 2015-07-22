@@ -8,7 +8,8 @@
   * [[Guide To Dimensional Pockets]]
   * [[End Crystal]]
   * [[Nether Crystal]]
-  * Nobody knew: [[Pocket Wrench]]
+* Secrets
+  * [[Pocket Wrench]]
 
 [[Config File]]
 
