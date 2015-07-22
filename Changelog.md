@@ -1,7 +1,6 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# *Next release*
-`0.11.1`
+# Current release - 0.11.1
 * **Added**
   * Crash log check: DP grabs the latest crash log (when the crash just happend and on startup) and checks if DP might be involved in the crash. If that's the case, it transmits the crashlog to the GameAnalytics service. *(That way I can hopefully get my hands on critical bugs even if users don't tell me about them, but just delete DP straight away instead.)*
   * Analytic events for crafting of all other DP items
@@ -9,7 +8,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Recipe: Crystals now do not get consumed when crafting a DP, but the recipe only yields one item. *(can be changed back to the old way via the config)*
 
 
-# Current release - 0.11.0
+# 0.11.0
 * **Added**
   * Fluid transfer support (finally :D)
   * OpenComputers support
