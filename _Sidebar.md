@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Submit a bug report]]
+
 -----
 
 **Mod Content**
