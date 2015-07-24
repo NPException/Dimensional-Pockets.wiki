@@ -1,5 +1,6 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
+
 # Current release - 0.11.2
 * **Fixed**
   * MC should now start up and complain properly if OmnisCore is not on version 0.0.6 (and not just crash)
