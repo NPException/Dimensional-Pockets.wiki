@@ -7,6 +7,7 @@ With vanilla Minecraft you will most likely use it as a portable storage room. I
 ## Crafting
 
 This is how you craft a dimensional pocket. Don't worry, those expensive crystals will last you more than one crafting.
+
 ![Dimensional Pocket Recipes](http://i.imgur.com/3iCgPrT.png)
 
 ### Connectors
