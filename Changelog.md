@@ -4,6 +4,8 @@ _Listed here are all (well not all but all important) changes since version 0.07
 `0.12.0`
 * **Changed**
   * Recipe. (again. sorry.) The crystals will now no longer last forever, but will get damaged with each crafted pocket. By default you can craft 4 Dimensional Pockets with a set of crystals, but that value is configurable.
+* **Fixed**
+  * Spawning of random particles when running over or falling onto a DP/DP-Wall
 
 # Current release - 0.11.2
 * **Fixed**
