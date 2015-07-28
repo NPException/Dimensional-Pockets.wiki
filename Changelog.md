@@ -6,8 +6,10 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Recipe. (again. sorry.) The crystals will now no longer last forever, but will get damaged with each crafted pocket. By default you can craft 4 Dimensional Pockets with a set of crystals, but that value is configurable.
   * Crash reports will now be transmitted to GA (if activated) with different severity levels, to distinguish the probability of DP beeing the reason for the crash
   * Crash reports will be compressed before transmitted them, to save time and bandwith while sending
+  * Temporarily removed configurable themes
 * **Fixed**
   * Spawning of random particles when running over or falling onto a DP/DP-Wall
+  * Made theme init thread safe. Should prevent a crash in the ItemRenderer
 
 # Current release - 0.11.2
 * **Fixed**
