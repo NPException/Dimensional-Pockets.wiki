@@ -1,9 +1,9 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# Next release
-`0.11.3`
+# Current release - 0.11.3
 * **Changed**
   * Recipe. (again. sorry.) The crystals will now no longer last forever, but will get damaged with each crafted pocket. By default you can craft 4 Dimensional Pockets with a set of crystals, but that value is configurable.
+  * Stupid template particles are now proper ones from here: <http://opengameart.org/content/2d-spell-effects>
   * Made static (fast graphics) and item pocket texture more pleasing to the eye (imho)
   * Crash reports will now be transmitted to GA (if activated) with different severity levels, to distinguish the probability of DP beeing the reason for the crash
   * Crash reports will be compressed before transmitted them, to save time and bandwith while sending
@@ -12,7 +12,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Spawning of random particles when running over or falling onto a DP/DP-Wall
   * Made theme init thread safe. Should prevent a crash in the ItemRenderer
 
-# Current release - 0.11.2
+# 0.11.2
 * **Fixed**
   * MC should now start up and complain properly if OmnisCore is not on version 0.0.6 (and not just crash)
   * Fixed a crash with an NPE in the TileRenderer
