@@ -4,6 +4,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 `0.11.4`
 * **Changed**
   * You can now place torches levers and beds directly on and in Dimensional Pockets. But you should still not try to sleep in there man...
+  * Analytics: preprocessing of crash-reports improved. I now strip all the data from the transmitted reports that I'd never need for tracking down bugs anyway.
 
 # Current release - 0.11.3
 * **Changed**
