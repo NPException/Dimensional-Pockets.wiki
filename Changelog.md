@@ -1,5 +1,10 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
+# *Next Release*
+`0.11.3`
+* **Changed**
+  * You can now place torches levers and beds directly on and in Dimensional Pockets. But you should still not try to sleep in there man...
+
 # Current release - 0.11.3
 * **Changed**
   * Recipe. (again. sorry.) The crystals will now no longer last forever, but will get damaged with each crafted pocket. By default you can craft 4 Dimensional Pockets with a set of crystals, but that value is configurable.
