@@ -1,7 +1,7 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
 # *Next Release*
-`0.11.3`
+`0.11.4`
 * **Changed**
   * You can now place torches levers and beds directly on and in Dimensional Pockets. But you should still not try to sleep in there man...
 
