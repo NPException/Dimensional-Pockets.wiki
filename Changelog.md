@@ -1,12 +1,11 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# *Next Release*
-`0.11.4`
+# Current release - 0.11.4
 * **Changed**
   * You can now place torches levers and beds directly on and in Dimensional Pockets. But you should still not try to sleep in there man...
   * Analytics: preprocessing of crash-reports improved. I now strip all the data from the transmitted reports that I'd never need for tracking down bugs anyway.
 
-# Current release - 0.11.3
+# 0.11.3
 * **Changed**
   * Recipe. (again. sorry.) The crystals will now no longer last forever, but will get damaged with each crafted pocket. By default you can craft 4 Dimensional Pockets with a set of crystals, but that value is configurable.
   * Stupid template particles are now proper ones from here: <http://opengameart.org/content/2d-spell-effects>
