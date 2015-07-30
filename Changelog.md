@@ -1,6 +1,10 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# Current release - 0.11.4
+# Current release - 0.11.4.1
+* **Fixed / Changed** 
+  * There was a rare crash happening due to the GameAnalyticsAPI, so I removed all dependencies except the Gson library from the GA API. This release contains the updated version.
+
+# 0.11.4
 * **Changed**
   * You can now place torches levers and beds directly on and in Dimensional Pockets. But you should still not try to sleep in there man...
   * Analytics: preprocessing of crash-reports improved. I now strip all the data from the transmitted reports that I'd never need for tracking down bugs anyway.
