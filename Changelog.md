@@ -1,7 +1,7 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
 # *Next release*
-0.11.5
+`0.11.5`
 * **Fixed**
   * Duplicate "Pocket Crafted" GA event
 * **Changed**
