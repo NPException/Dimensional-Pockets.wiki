@@ -1,11 +1,12 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
 # *Next release*
-`0.11.5`
+`1.0.0 final`
 * **Fixed**
   * Duplicate "Pocket Crafted" GA event
 * **Changed**
-  * Updated for GameAnalyticsAPI 1.1
+  * Updated for GameAnalyticsAPI 1.3
+  * Pulled required parts of Omnis Core into DP (OC is no longer required)
 
 # Current release - 0.11.4.1
 * **Fixed / Changed** 
