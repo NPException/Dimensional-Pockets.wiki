@@ -2,7 +2,7 @@
 
 ![Dimensional Pockets](http://i.imgur.com/zHQugGQ.png)
 
-**Feel free to make this a good resource on how the mod works :)**
+Here you'll find everything you need to know to get started using the Dimensional Pockets Minecraft Mod. All relevant Wiki-Pages are listed in the menu on the side.
 
 >Greetings,
 >
