@@ -7,3 +7,7 @@ If you are inside of a Dimensional Pocket and use the End Crystal, it will set y
 ### Recipe
 
 ![End Crystal recipe](http://i.imgur.com/Gk3R2Ig.png)
+
+#### If *use_peaceful_recipes = true*
+
+![End Crystal peaceful recipe](http://i.imgur.com/aCwJ0s0.png)
