@@ -1,7 +1,7 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# *Next release*
-`1.0.0 final`
+
+# Current release - 1.0.0
 * **Added**
   * Alternative "peaceful" recipes for the Nether Crystal and End Crystal
 * **Fixed**
@@ -12,7 +12,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Updated for GameAnalyticsAPI 1.3
   * Pulled required parts of Omnis Core into DP (OC is no longer required)
 
-# Current release - 0.11.4.1
+#0.11.4.1
 * **Fixed / Changed** 
   * There was a rare crash happening due to the GameAnalyticsAPI, so I removed all dependencies except the Gson library from the GA API. This release contains the updated version.
 
