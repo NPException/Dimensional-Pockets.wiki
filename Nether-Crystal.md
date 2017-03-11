@@ -1,6 +1,6 @@
 ![Nether Crystal](http://i.imgur.com/p2GfSaJ.png)
 
-This is arguably the most usefull item in the mod. First of all, it's fucking expensive. Isn't that nice? But aside from that, here's what you can do with the Nether Crystal:
+This is arguably the most usefull item in the mod. First of all, it's awfully expensive. Isn't that nice? But aside from that, here's what you can do with the Nether Crystal:
 
 ### Usage
 
