@@ -12,6 +12,7 @@
   * [[Nether Crystal]]
 
 [[Config File]]
+[[Analytics]]
 
 -----
 
