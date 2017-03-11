@@ -13,6 +13,10 @@ Config options are written down in the following form:
 * **color_blind_mode**: (`true, false` - Default: `false`)
   * If you have a hard time distinguishing colours, you can change this to `true`. Gameplay relevant parts of the mod will be displayed in a color independent way.
 
+_Example:_
+
+![colourblind mode example](http://i.imgur.com/W86lhXW.png)
+
 * **do_version_check**: (`true, false` - Default: `true`)
   * If you do not want the mod to check for more recent versions, set this to ´false´.
 
