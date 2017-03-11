@@ -13,3 +13,7 @@ Inside of a [[Dimensional Pocket]] you will see a so called [[Connector|Dimensio
 ### Recipe
 
 ![Nether Crystal recipe](http://i.imgur.com/VN6EZ30.png)
+
+#### If *use_peaceful_recipes = true*
+
+![Nether Crystal peaceful recipe](http://i.imgur.com/EiF2e3I.png)
