@@ -4,6 +4,8 @@ _Listed here are all (well not all but all important) changes since version 0.07
 `1.0.0 final`
 * **Fixed**
   * Duplicate "Pocket Crafted" GA event
+  * Possible crash when trying to retrieve fluid from a DP that was connected to an empty fluid container
+  * Nether/EndCrystal dupe bug
 * **Changed**
   * Updated for GameAnalyticsAPI 1.3
   * Pulled required parts of Omnis Core into DP (OC is no longer required)
