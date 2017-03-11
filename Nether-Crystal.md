@@ -10,6 +10,8 @@ If you use the Nether Crystal on a face/wall of a [[Dimensional Pocket]], you wi
 
 Inside of a [[Dimensional Pocket]] you will see a so called [[Connector|Dimensional Pocket#connectors]] on each wall. If you sneak and right click anywhere on a wall inside of Pocket, you will move the [[Connector|Dimensional Pocket#connectors]] of that wall to where you just clicked.
 
+Rumor has it that there is a much cheaper alternative to the Nether Crystal. There's probably a page about it on this wiki somewhere.
+
 ### Recipe
 
 ![Nether Crystal recipe](http://i.imgur.com/VN6EZ30.png)
