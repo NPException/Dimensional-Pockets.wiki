@@ -2,6 +2,8 @@ _Listed here are all (well not all but all important) changes since version 0.07
 
 # *Next release*
 `1.0.0 final`
+* **Added**
+  * Alternative "peaceful" recipes for the Nether Crystal and End Crystal
 * **Fixed**
   * Duplicate "Pocket Crafted" GA event
   * Possible crash when trying to retrieve fluid from a DP that was connected to an empty fluid container
