@@ -1,7 +1,7 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
 
-# Current release - 1.0.0
+# Current release - 1.0.1
 * **Added**
   * Alternative "peaceful" recipes for the Nether Crystal and End Crystal
 * **Fixed**
