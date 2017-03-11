@@ -41,57 +41,27 @@ Config options are written down in the following form:
 
 ### Graphics
 
-* **force_fancy_rendering**: (`0, 1, 2` - Default: `0`)
-  * (This setting only affects the client) Using a different value than the default enables you to force fancy rendering of the particle fields on or off.
+* **force_fancy_rendering**: (`0, 1, 2` - Default: `0`, This setting only affects the client)
+  * Using a different value than the default enables you to force fancy rendering of the particle fields on or off.
     * `0` = Particle field appearance based on Minecraft's Graphics settings (fancy or fast)
     * `1` = Particle field appearance forced to non-fancy version
     * `2` = Particle field appearance forced to fancy version
 
-* **name_of_config_option**: (`allowed values` - Default: `default value`)
-  * Description Text.
+* **number_of_particle_planes**: (`1 ~ 50` - Default: `15`, This setting only affects the client)
+  * If you experience low FPS, try reducing this number first before switching fancy rendering off entirely. Or if you have render power to spare you could raise this value. This setting will have no effect if you enabled the particle field shader setting.
 
-* **name_of_config_option**: (`allowed values` - Default: `default value`)
-  * Description Text.
+* **use_shader_for_particle_field**: (`true, false` - Default: `false`)
+  * If set to true, a shader will be used for the particle field rendering instead of the regular method.
 
-* **name_of_config_option**: (`allowed values` - Default: `default value`)
-  * Description Text.
+### Debugging
 
+* **can_break_pocket_wall_in_creative**: (`true, false` - Default: `false`)
+  * Set this to `true` if you desperately want to try to break your world. Correct behaviour of the mod is not guaranteed if you do this.
 
-graphics {
-    # If you experience low FPS, try reducing this number first
-    # before switching fancy rendering off entirely.
-    # Or if you have render power to spare you could raise this value.
-    # (This setting only affects the client. This setting will have no effect if you use the particle field shader)
-    #  [range: 1 ~ 50, default: 15]
-    I:number_of_particle_planes=15
+* **enforce_sided_methods**: (`true, false` - Default: `false`)
+  * If set to `true` a RuntimeException will be thrown if there ever is a client-only method called by the server or vice versa. This may help to find the root of weird behaviour in and around a Dimensional Pocket.
 
-    # If set to true, a shader will be used for the particle field rendering instead of the old method.
-    #  [default: false]
-    B:use_shader_for_particle_field=false
-}
+### Analytics
 
-
-
-
-# Configuration file
-
-analytics {
-    # If this is set to true AND you have snooper enabled in Minecraft, the mod will collect anonymous usage data.
-    # For example how much RF and Fluids pass through Pockets and how many players get trapped.
-    #  [default: true]
-    B:may_collect_anonymous_usage_data=true
-}
-
-
-debugging {
-    # Set this to "true" if you desperately want to try to break your world :P
-    #  [default: false]
-    B:can_break_pocket_wall_in_creative=false
-
-    # If set to "true" a RuntimeException will be thrown if there ever
-    # is a client-only method called by the server or vice versa.
-    #  [default: false]
-    B:enforce_sided_methods=false
-}
-
-
+* **may_collect_anonymous_usage_data**: (`true, false` - Default: `true`)
+  * If this is set to true AND you have snooper enabled in Minecraft, the mod will collect anonymous usage data and send it to NPException's account on [GameAnalytics](http://www.gameanalytics.com). For example how much RF and Fluids pass through Pockets and how many players get trapped inside of them. For the full list of data that may be collected by Dimensional Pockets, head over to the Wiki page on [[Analytics]].
