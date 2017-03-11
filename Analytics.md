@@ -1,0 +1,3 @@
+By default, Dimensional Pockets will collect anonymous usage data if the Snooper setting in Minecraft itself is enabled. The collected data is used to see how many players are using Dimensional Pockets, get automatic crash reports, and is otherwise purely for my own (NPException) enjoyment. I just like to look at nice graphs and numbers.
+
+I use my own [GameAnalytics API](https://github.com/NPException/GameAnalyticsAPI/) to send data to the [GameAnalytics](http://www.gameanalytics.com) servers.
