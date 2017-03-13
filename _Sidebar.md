@@ -12,7 +12,7 @@
   * [[End Crystal]]
   * [[Nether Crystal]]
 * Misc
-  * [[/dptweak]] chat command
+  * [[dptweak]] chat command
   * [[Config File]]
   * [[Analytics]]
 
