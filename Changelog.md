@@ -1,7 +1,15 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
+# Current release - 1.0.2
+* **Added**
+  * Showing link to Wiki when Guide book is first held in hand
+  * `/dptweak save` will save the current graphics options
+* **Changed**
+  * renamed /dimptweak command to /dptweak
+  * made the /dptweak command easier to understand
+  * when `force_fancy_rendering` is `0` (default), and Minecrafts graphics are set to "Fast", a low particle plane count (3) will be used instead of the static texture. (which is still available when `force_fance_rendering` is set to `1`)
 
-# Current release - 1.0.1
+# 1.0.1
 * **Added**
   * Alternative "peaceful" recipes for the Nether Crystal and End Crystal
 * **Fixed**
@@ -12,7 +20,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
   * Updated for GameAnalyticsAPI 1.3
   * Pulled required parts of Omnis Core into DP (OC is no longer required)
 
-#0.11.4.1
+# 0.11.4.1
 * **Fixed / Changed** 
   * There was a rare crash happening due to the GameAnalyticsAPI, so I removed all dependencies except the Gson library from the GA API. This release contains the updated version.
 
