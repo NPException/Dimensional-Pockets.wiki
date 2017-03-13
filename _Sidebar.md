@@ -5,15 +5,16 @@
 -----
 
 **Mod Content**
-* [[Dimensional Pocket]]
+* Blocks
+  * [[Dimensional Pocket]]
 * Items
   * [[Guide To Dimensional Pockets]]
   * [[End Crystal]]
   * [[Nether Crystal]]
-
-[[Config File]]
-
-[[Analytics]]
+* Misc
+  * [[/dptweak]] chat command
+  * [[Config File]]
+  * [[Analytics]]
 
 -----
 
