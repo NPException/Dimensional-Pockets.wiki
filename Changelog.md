@@ -1,6 +1,10 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
-# Current release - 1.0.2
+# Current Release - 1.0.3
+* **Fixed**
+  * Removed OpenComputers Api classes. They aren't needed at runtime and caused issues in at least one modpack.
+
+# 1.0.2
 * **Added**
   * Showing link to Wiki when Guide book is first held in hand
   * `/dptweak save` will save the current graphics options
