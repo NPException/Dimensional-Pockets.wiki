@@ -11,7 +11,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 * **Changed**
   * renamed /dimptweak command to /dptweak
   * made the /dptweak command easier to understand
-  * when `force_fancy_rendering` is `0` (default), and Minecrafts graphics are set to "Fast", a low particle plane count (3) will be used instead of the static texture. (which is still available when `force_fance_rendering` is set to `1`)
+  * when `force_fancy_rendering` is `0` (default), and Minecrafts graphics are set to "Fast", a low particle plane count (3) will be used instead of the static texture. (which is still available when `force_fancy_rendering` is set to `1`)
 
 # 1.0.1
 * **Added**
