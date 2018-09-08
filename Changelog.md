@@ -1,8 +1,12 @@
 _Listed here are all (well not all but all important) changes since version 0.07.7. That was the last release after ModJam 4, before Dimensional Pockets development was on pause for some time._
 
+# Upcoming - 1.0.5
+* **Fixed**
+  * #107 - Dimensional Pockets finally work in the End. _(I'm surprised this wasn't reported earlier. It never worked until now.)_
+
 # Current Release - 1.0.3
 * **Fixed**
-  * Removed OpenComputers Api classes. They aren't needed at runtime and caused issues in at least one modpack.
+  * Removed OpenComputers API classes. They aren't needed at runtime and caused issues in at least one modpack.
 
 # 1.0.2
 * **Added**
