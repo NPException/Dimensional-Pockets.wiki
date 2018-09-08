@@ -2,7 +2,7 @@ _Listed here are all (well not all but all important) changes since version 0.07
 
 # Upcoming - 1.0.5
 * **Fixed**
-  * #107 - Dimensional Pockets finally work in the End. _(I'm surprised this wasn't reported earlier. It never worked until now.)_
+  * [#107](https://github.com/NPException/Dimensional-Pockets/issues/107) - Dimensional Pockets finally work in the End. _(I'm surprised this wasn't reported earlier. It never worked until now.)_
 
 # Current Release - 1.0.3
 * **Fixed**
